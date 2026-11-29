@@ -147,6 +147,7 @@ using (var scope = app.Services.CreateScope())
         }
     }
 }
+//Ready for render deployement
 
 app.UseCors("AllowApp");
 app.UseHttpsRedirection();
